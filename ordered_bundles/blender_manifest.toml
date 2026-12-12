@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "ordered_bundles"
+version = "1.3.0"
+name = "Ordered Bundles"
+tagline = "Route node wires in parallel lanes or sweep across cables to tie"
+maintainer = "Gianmarco Simone"
+type = "add-on"
+tags = ["Node"]
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", ".*"]
